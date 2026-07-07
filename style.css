@@ -1,0 +1,254 @@
+:root{
+    --branco:#ffffff;
+    --roxo-fundo:#f5efff;
+    --roxo-claro:#e9d5ff;
+    --roxo-medio:#c084fc;
+    --roxo:#8b5cf6;
+    --roxo-escuro:#6d28d9;
+    --texto:#3b0764;
+    --cinza:#6b7280;
+    --barra:#ddd6fe;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#f5efff,#ede9fe,#ddd6fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.container{
+    width:100%;
+    max-width:950px;
+}
+
+.logo{
+    font-size:75px;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+h1{
+    text-align:center;
+    color:var(--roxo-escuro);
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.autor{
+    text-align:center;
+    color:var(--texto);
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.autor strong{
+    color:var(--roxo-escuro);
+}
+
+.subtitulo{
+    text-align:center;
+    color:var(--cinza);
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+.conteudo-senha{
+    margin-bottom:35px;
+}
+
+.conteudo-senha label{
+    display:block;
+    font-weight:600;
+    margin-bottom:10px;
+    color:var(--texto);
+}
+
+#campo-senha{
+    width:100%;
+    padding:18px;
+    font-size:22px;
+    border:2px solid var(--roxo);
+    border-radius:14px;
+    outline:none;
+    background:white;
+    color:var(--texto);
+    transition:.3s;
+}
+
+#campo-senha:focus{
+    border-color:var(--roxo-escuro);
+    box-shadow:0 0 10px rgba(109,40,217,.25);
+}
+
+h2{
+    text-align:center;
+    color:var(--roxo-escuro);
+    margin-bottom:30px;
+}
+
+.parametros{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.parametro-senha{
+    background:var(--branco);
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 10px 25px rgba(109,40,217,.12);
+    transition:.3s;
+}
+
+.parametro-senha:hover{
+    transform:translateY(-5px);
+}
+
+.parametro-senha__titulo{
+    text-align:center;
+    margin-bottom:20px;
+    color:var(--roxo-escuro);
+}
+
+.parametro-senha-botoes{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.parametro-senha__botao{
+    background:var(--roxo);
+    color:white;
+    border:none;
+    width:55px;
+    height:55px;
+    font-size:28px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.parametro-senha__botao:first-child{
+    border-radius:12px 0 0 12px;
+}
+
+.parametro-senha__botao:last-child{
+    border-radius:0 12px 12px 0;
+}
+
+.parametro-senha__botao:hover{
+    background:var(--roxo-escuro);
+}
+
+.parametro-senha__texto{
+    width:80px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-top:2px solid var(--roxo);
+    border-bottom:2px solid var(--roxo);
+    background:white;
+    color:var(--texto);
+    font-size:24px;
+    font-weight:bold;
+}
+
+.parametro-senha-checkbox{
+    margin:14px 0;
+    display:flex;
+    align-items:center;
+}
+
+.checkbox{
+    width:18px;
+    height:18px;
+    accent-color:var(--roxo-escuro);
+}
+
+.parametro-senha-checkbox label{
+    margin-left:10px;
+    color:var(--texto);
+}
+
+.barra{
+    width:100%;
+    height:24px;
+    background:var(--barra);
+    border-radius:30px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.forca{
+    height:24px;
+    position:relative;
+    bottom:24px;
+    border-radius:30px;
+    transition:.4s;
+}
+
+.fraca{
+    width:25%;
+    background:#ef4444;
+}
+
+.media{
+    width:55%;
+    background:#facc15;
+}
+
+.forte{
+    width:100%;
+    background:#22c55e;
+}
+
+.parametro-senha-textos{
+    display:flex;
+    justify-content:space-between;
+    margin-top:-10px;
+    font-size:14px;
+    font-weight:600;
+    color:var(--texto);
+}
+
+.entropia{
+    margin-top:18px;
+    text-align:center;
+    line-height:22px;
+    color:var(--cinza);
+    font-size:15px;
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+@media(max-width:768px){
+
+    .parametros{
+        grid-template-columns:1fr;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    .logo{
+        font-size:60px;
+    }
+
+    #campo-senha{
+        font-size:18px;
+    }
+
+}
